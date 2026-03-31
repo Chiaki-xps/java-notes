@@ -1,0 +1,48 @@
+# ===== IDE 配置 =====
+# IntelliJ IDEA 个人工作区配置（团队共享的 .iml、部分 .idea 配置可选择保留）
+.idea/workspace.xml
+.idea/shelf/
+.idea/markdown.xml
+.idea/httpRequests/
+.idea/usage.statistics.xml
+.idea/dictionaries/
+
+# Eclipse / VS Code
+.classpath
+.project
+.settings/
+.vscode/
+
+# ===== Java 编译产物 =====
+# 编译输出目录
+out/
+build/
+target/
+*.class
+
+# JAR 包
+*.jar
+*.war
+*.ear
+
+# ===== 日志与临时文件 =====
+*.log
+*.tmp
+*.bak
+
+# ===== 系统文件 =====
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# ===== 包管理 =====
+# Maven / Gradle 本地缓存与包装器
+.mvn/timing.properties
+.gradle/
+!gradle-wrapper.jar
+
+# Node（如果以后加前端笔记示例）
+node_modules/
